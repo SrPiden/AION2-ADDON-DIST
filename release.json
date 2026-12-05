@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "published_at_utc": "2026-12-05T18:30:56Z",
+  "file_name": "Aion2Observatorio_Portable_Win64.zip",
+  "size_mb": 93.97,
+  "sha256": "3603cf1bee2d787c0b3440824edc596167c2c13ec617e464bf606170d5928144",
+  "download_url": "https://github.com/SrPiden/AION2-ADDON-DIST/raw/main/Aion2Observatorio_Portable_Win64.zip",
+  "notes": "Distribución portable autónoma para Windows 10/11 (no requiere Python)."
+}
